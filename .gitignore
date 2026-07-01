@@ -1,0 +1,39 @@
+# ============================================================
+# ECO-SHOP — .gitignore
+# ============================================================
+
+# ----- Database credentials (NEVER push these) -----
+includes/db.php
+
+# ----- OS generated files -----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ----- IDE / Editor folders -----
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ----- PHP temporary / cache files -----
+*.log
+*.cache
+/cache/
+
+# ----- XAMPP / server-specific -----
+/error_log
+/php_errorlog
+
+# ----- Node modules (if any frontend tooling is added later) -----
+node_modules/
+npm-debug.log*
+
+# ----- Build output -----
+/dist/
+/build/
+
+# ----- Environment config files -----
+.env
+.env.*
+config.local.php
