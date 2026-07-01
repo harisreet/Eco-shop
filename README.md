@@ -27,13 +27,14 @@ An eco-friendly e-commerce web application built with **PHP**, **MySQL**, and **
 
 ## 🛠️ Tech Stack
 
-| Layer      | Technology          |
-|------------|---------------------|
-| Frontend   | HTML5, CSS3         |
-| Backend    | PHP (Procedural)    |
-| Database   | MySQL               |
-| Server     | XAMPP (Apache)      |
-| Font       | Google Fonts — Montserrat |
+| Layer      | Technology                     |
+|------------|--------------------------------|
+| Frontend   | HTML5, CSS3, JavaScript        |
+| AJAX       | Fetch API (Live Search)        |
+| Backend    | PHP (Procedural)               |
+| Database   | MySQL                          |
+| Server     | XAMPP (Apache)                 |
+| Font       | Google Fonts — Montserrat      |
 
 ---
 
